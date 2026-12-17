@@ -1,0 +1,348 @@
+/* Fund Crisis 2026 — editorial layout, terminal numbers.
+   Red = crash/danger · amber = warning · navy = institutions/response. */
+
+:root {
+  --paper: #f6f1e7;
+  --paper-2: #ece4d4;
+  --paper-3: #e2d8c4;
+  --navy: #14213d;
+  --navy-2: #1f2f55;
+  --text: #262f40;
+  --muted: #545d6c;
+  --line: #d3c8b4;
+  --red: #b3261e;
+  --red-soft: #f3dcd6;
+  --amber: #9a5209;        /* amber for text on paper (contrast ≈5.2:1) */
+  --amber-bright: #f2a65a; /* amber on navy */
+  --blue: #2f5d8a;
+  --gray: #5b6472;
+  --green: #1f7a4d;
+  --pale: #c9d3e3;
+  --on-navy: #e4e9f1;
+
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --sans: 'Inter', 'Segoe UI', Arial, sans-serif;
+  --mono: 'JetBrains Mono', Consolas, 'Courier New', monospace;
+
+  --pad-x: 64px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html,
+body,
+.reveal-viewport {
+  background: var(--paper);
+  background-color: var(--paper);
+}
+
+.reveal {
+  font-family: var(--sans);
+  font-size: 18px;
+  color: var(--text);
+}
+.reveal .slides {
+  text-align: left;
+}
+.reveal .slides section {
+  height: 720px;
+  padding: 0;
+  box-sizing: border-box;
+  line-height: 1.35;
+}
+.reveal p,
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal ol,
+.reveal ul {
+  margin: 0;
+}
+
+/* ---------- Chrome: slide number, progress ---------- */
+.reveal .slide-number a {
+  color: inherit;
+  text-decoration: none;
+}
+.reveal .slide-number {
+  font-family: var(--mono);
+  font-size: 13px;
+  background: transparent;
+  color: var(--muted);
+  right: 22px;
+  bottom: 14px;
+}
+.reveal.has-dark-background .slide-number {
+  color: var(--pale);
+}
+/* PDF export: colour each page number by its own page, not by the slide that was current at print time. */
+html.reveal-print .reveal .slide-number-pdf {
+  color: var(--muted);
+}
+html.reveal-print .reveal .pdf-page:has(> section.is-dark) > .slide-number-pdf {
+  color: var(--pale);
+}
+.reveal .controls {
+  color: var(--navy);
+}
+.reveal.has-dark-background .controls {
+  color: var(--amber-bright);
+}
+.reveal .progress {
+  height: 3px;
+  color: var(--red);
+}
+
+/* ---------- Content slide frame ---------- */
+.sl-head {
+  position: absolute;
+  left: var(--pad-x);
+  right: var(--pad-x);
+  top: 44px;
+}
+.eyebrow {
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  color: var(--red);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background: currentColor;
+  flex: none;
+}
+.title {
+  margin-top: 10px !important;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1.12;
+  color: var(--navy);
+  letter-spacing: -0.005em;
+}
+.sl-body {
+  position: absolute;
+  left: var(--pad-x);
+  right: var(--pad-x);
+  top: 158px;
+  bottom: 72px;
+}
+.sl-source {
+  position: absolute;
+  left: var(--pad-x);
+  right: 140px;
+  bottom: 24px;
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+/* ---------- Shared elements ---------- */
+.num {
+  font-family: var(--mono);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.nowrap {
+  white-space: nowrap;
+}
+.badge {
+  display: inline-block;
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 0.78em;
+  line-height: 1;
+  padding: 3px 6px 2px;
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+  vertical-align: 0.1em;
+  letter-spacing: 0.02em;
+}
+.badge--hedge { color: var(--red); }
+.badge--mmf { color: var(--blue); }
+.badge--stock { color: var(--navy); }
+.is-dark .badge--hedge,
+.panel-dark .badge--hedge { color: #ff8a80; }
+
+.step-dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--red);
+  color: #fff;
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 16px;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+/* Fragments: short rise + fade. Never long enough to hold up the talk. */
+.reveal .slides section .fragment.rise {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(14px);
+  transition: opacity 0.35s var(--ease-out), transform 0.45s var(--ease-out), visibility 0s 0.45s;
+}
+.reveal .slides section .fragment.rise.visible {
+  opacity: 1;
+  visibility: inherit;
+  transform: none;
+  transition: opacity 0.35s var(--ease-out), transform 0.45s var(--ease-out);
+}
+
+/* Fragments: card flip (rotates down from the top edge). Parent gets .persp. */
+.persp {
+  perspective: 1100px;
+}
+.reveal .slides section .fragment.flip {
+  opacity: 0;
+  visibility: hidden;
+  transform: rotateX(-78deg);
+  transform-origin: 50% 0;
+  transition: opacity 0.25s linear, transform 0.55s var(--ease-out), visibility 0s 0.55s;
+}
+.reveal .slides section .fragment.flip.visible {
+  opacity: 1;
+  visibility: inherit;
+  transform: none;
+  transition: opacity 0.25s linear, transform 0.55s var(--ease-out);
+}
+
+/* Slide entrance: blocks settle from a slight 3D tilt. Final state is the base style,
+   so print and reduced motion simply show it. --d staggers. */
+@keyframes tilt-in {
+  from {
+    opacity: 0;
+    transform: perspective(1000px) rotateX(22deg) translateY(26px);
+  }
+}
+.reveal .slides section.present .tilt-in {
+  animation: tilt-in 0.75s var(--ease-out) both;
+  animation-delay: var(--d, 0ms);
+  transform-origin: 50% 100%;
+}
+
+/* 3D horizontal bars: front face + top face + side face. Width animates from 0.
+   Set --c (colour) and --w (final width) inline. */
+.hbar {
+  position: relative;
+  display: block;
+  height: 24px;
+  width: var(--w);
+  min-width: 2px;
+  background: var(--c, var(--red));
+  transition: width 0.9s var(--ease-out);
+  transition-delay: var(--d, 120ms);
+  flex: none;
+}
+.hbar::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: 7px;
+  background: color-mix(in srgb, var(--c, var(--red)) 62%, white);
+  transform: skewX(-45deg);
+  transform-origin: 0 100%;
+}
+.hbar::after {
+  content: '';
+  position: absolute;
+  left: 100%;
+  top: 0;
+  bottom: 0;
+  width: 7px;
+  background: color-mix(in srgb, var(--c, var(--red)) 70%, black);
+  transform: skewY(-45deg);
+  transform-origin: 0 0;
+}
+.hbar--hatch {
+  background-image: repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.28) 0 3px, transparent 3px 8px);
+}
+/* Bars that end exactly at a dashed limit line: no side face, top face stops at the line. */
+.hbar--flush::after { display: none; }
+.hbar--flush::before { right: 7px; }
+html:not(.no-motion) .reveal .slides section:not(.present) .hbar,
+html:not(.no-motion) .reveal .slides section .fragment:not(.visible) .hbar {
+  width: 0;
+  min-width: 0;
+}
+
+/* Text highlighter sweep (used for evidence lines). */
+.hl {
+  background-image: linear-gradient(transparent 58%, rgba(242, 166, 90, 0.55) 58%);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  transition: background-size 0.8s var(--ease-out) 0.35s;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+html:not(.no-motion) .reveal .slides section .fragment:not(.visible) .hl,
+html:not(.no-motion) .reveal .slides section:not(.present) .hl {
+  background-size: 0% 100%;
+}
+
+.icon-dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #fff;
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 16px;
+  background: var(--red);
+}
+.icon-dot--info {
+  background: var(--navy);
+}
+
+/* ---------- Dark slides (cover, references) ---------- */
+.is-dark {
+  color: var(--on-navy);
+}
+.is-dark .eyebrow {
+  color: var(--amber-bright);
+}
+.is-dark .title {
+  color: #fff;
+}
+
+/* ---------- WIP placeholder (removed once every slide exists) ---------- */
+.placeholder .sl-body {
+  display: grid;
+  place-items: center;
+  border: 2px dashed var(--line);
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 15px;
+}
+
+/* ---------- Motion off: reduced-motion users and PDF export ---------- */
+html.no-motion .reveal *,
+html.no-motion .reveal *::before,
+html.no-motion .reveal *::after {
+  transition: none !important;
+  animation: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal *,
+  .reveal *::before,
+  .reveal *::after {
+    transition-duration: 0s !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,25 @@
+# Local-only material (never committed)
+private/
+reference/
+
+# Source documents: link to them, do not commit them
+*.pdf
+*.zip
+*.pptx
+
+# Build output, tooling, notes
+node_modules/
+dist/
+dist-*/
+.vite/
+pdf/
+research_notes/
+reports/
+*.log
+.env
+.env.*
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

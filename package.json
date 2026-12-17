@@ -1,0 +1,34 @@
+{
+  "name": "fund-crisis-2026",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "homepage": "https://nesthelightbringer.github.io/fund-crisis-2026/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nesthelightbringer/fund-crisis-2026.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode public",
+    "dev:class": "vite --mode class",
+    "build:class": "vite build --mode class && node scripts/check-build.mjs class",
+    "build:public": "vite build --mode public && node scripts/check-build.mjs public",
+    "check:repo": "node scripts/check-repo.mjs",
+    "preview:class": "vite preview --mode class --outDir dist-class",
+    "preview:public": "vite preview --mode public --outDir dist-public --port 4173 --strictPort",
+    "pdf:class": "node scripts/pdf.mjs class",
+    "verify:class": "node scripts/verify.mjs class",
+    "verify:public": "node scripts/verify.mjs public http://localhost:4173/",
+    "og-image": "node scripts/og-image.mjs"
+  },
+  "dependencies": {
+    "reveal.js": "^5.2.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.0.0",
+    "vite": "^8.4.1",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
