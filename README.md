@@ -22,7 +22,7 @@ warnings and the policy response.
 | Scale | 2,886 investment funds, ≈5.9 million investors, ≈11.1 tn TL in fund assets (end-Aug 2026) |
 | Feedback loop | One hedge fund (TLY) reported a 4,233% return for 2025, versus 14.6% for the BIST 100 |
 | Concentration | TLY’s top five holdings were 74.9% of the fund; under the new Fund Guide, positions above 5% of a portfolio may total at most 20% |
-| Valuation | DSTKF: IPO at 46.98 TL, valued at ≈2,320 TL (≈49×); P/B ≈57× vs 1.4× sector median; P/E ≈395× vs 4.7× |
+| Valuation | DSTKF: IPO at 46.98 TL, valued at ≈2,320 TL (≈49×); P/B ≈52× vs 1.4× sector median; P/E ≈158× vs 4.7× |
 | Money market risk | TP2 lent via repo at 43%, above the CBRT’s 40% overnight lending ceiling (policy rate 37%); one-year return +60.4% |
 | Market impact | September 2026: BIST 30 −9.8%, BIST 100 −16.65%, BIST All-100 ≈−35% |
 

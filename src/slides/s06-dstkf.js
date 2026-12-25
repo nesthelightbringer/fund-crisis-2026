@@ -36,8 +36,8 @@ export default function dstkf({ content }) {
           </thead>
           <tbody>
             <tr><td>Market value</td><td class="num hot">≈773 bn TL</td><td class="num">–</td><td></td></tr>
-            <tr><td>Price / book value</td><td class="num hot">≈57×</td><td class="num">1.4×</td><td>${logBars(57, 1.4)}</td></tr>
-            <tr><td>Price / earnings (9M 2026, annualised)</td><td class="num hot">≈395×</td><td class="num">4.7×</td><td>${logBars(395, 4.7)}</td></tr>
+            <tr><td>Price / book value</td><td class="num hot">≈52×</td><td class="num">1.4×</td><td>${logBars(52, 1.4)}</td></tr>
+            <tr><td>Price / earnings (12 months to Jun 2026)</td><td class="num hot">≈158×</td><td class="num">4.7×</td><td>${logBars(158, 4.7)}</td></tr>
             <tr><td>Share of free float held by TLY</td><td class="num hot">≈32%</td><td class="num">–</td><td></td></tr>
           </tbody>
         </table>
@@ -71,7 +71,7 @@ export default function dstkf({ content }) {
     title: 'Destek Faktoring: price versus fundamentals',
     body,
     source:
-      'Sources: Destek Faktoring, IPO Assumptions Realisation Report No. 8 (KAP, 23 Nov 2026); TLY portfolio report, 4 Sep 2026 (KAP). *Domestic peers in the IPO report. Market value assumes 333.3 m shares.',
+      'Sources: Destek Faktoring, IPO Assumptions Realisation Report No. 8 (KAP, 23 Nov 2026); financial report, 30 Jun 2026 (KAP); TLY portfolio report, 4 Sep 2026 (KAP). *Domestic peers in the IPO report. Market value assumes 333.3 m shares.',
     notes: content[6].notes,
   });
 }

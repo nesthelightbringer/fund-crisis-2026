@@ -177,17 +177,17 @@ IPO projections used Tera Yatırım’s estimates: the group whose funds later h
 | Implied valuation (4 Sep 2026) | DSTKF | Sector median* |
 | --- | --- | --- |
 | Market value | ≈773 bn TL | – |
-| Price / book value | ≈57× | 1.4× |
-| Price / earnings (9M 2026, annualised) | ≈395× | 4.7× |
+| Price / book value | ≈52× | 1.4× |
+| Price / earnings (12 months to Jun 2026) | ≈158× | 4.7× |
 | Share of free float held by TLY | ≈32% | – |
 
-Sources: Destek Faktoring, IPO Assumptions Realisation Report No. 8 (KAP, 23 Nov 2026); TLY portfolio report, 4 Sep 2026 (KAP). *Domestic peers in the IPO report. Market value assumes 333.3 m shares.
+Sources: Destek Faktoring, IPO Assumptions Realisation Report No. 8 (KAP, 23 Nov 2026); financial report, 30 Jun 2026 (KAP); TLY portfolio report, 4 Sep 2026 (KAP). *Domestic peers in the IPO report. Market value assumes 333.3 m shares.
 6
 
 ### Notes:
 TLY’nin en büyük hissesi Destek Faktoring. Kaynak, şirketin KAP’a koyduğu 8 numaralı Gerçekleşme Raporu: halka arz fiyatının dayandığı varsayımlar tutmuş mu, onu gösteriyor.
 
-Şirket Şubat 2025’te 46,98 liradan halka arz edildi. 4 Eylül 2026’da TLY portföyünde hisse yaklaşık 2.320 liradan değerleniyordu: halka arz fiyatının yaklaşık 49 katı. Bu fiyattan piyasa değeri yaklaşık 773 milyar lira; özkaynak 13,7 milyar lira, yani piyasa değeri/defter değeri yaklaşık 57 kat, sektör medyanı 1,4. Fiyat/kazanç yaklaşık 395 kat, sektör medyanı 4,7. TLY tek başına halka açık payların yaklaşık üçte birini tutuyordu.
+Şirket Şubat 2025’te 46,98 liradan halka arz edildi. 4 Eylül 2026’da TLY portföyünde hisse yaklaşık 2.320 liradan değerleniyordu: halka arz fiyatının yaklaşık 49 katı. Bu fiyattan piyasa değeri yaklaşık 773 milyar lira; o gün bilinen son bilançoda (30 Haziran) özkaynak 14,8 milyar lira, yani piyasa değeri/defter değeri yaklaşık 52 kat, sektör medyanı 1,4. Son 12 ayın kârıyla fiyat/kazanç yaklaşık 158 kat, sektör medyanı 4,7. TLY tek başına halka açık payların yaklaşık üçte birini tutuyordu.
 
 Sağda temeller: net kâr, halka arzdaki 2026 tahmininin yüzde 35’inde, faktoring alacakları yüzde 53’ünde. Takipteki alacaklar 86 milyon lira tahmin edilmişken 3,8 milyar lira, yaklaşık 45 kat. Projeksiyonlar, raporun ifadesiyle, şirket yönetimi ile Tera Yatırım’ın tahminlerine dayanıyor; yani hisseyi sonra fonlarında toplayan grubun.
 
