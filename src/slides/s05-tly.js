@@ -48,7 +48,7 @@ export default function tly({ content }) {
   const body = `
   <div class="tly">
     <div class="tly-chart tilt-in">
-      <p class="chart-title">Largest holdings, % of fund (KAP report, week of 31 Aug 2026)</p>
+      <p class="chart-title">Largest holdings, % of fund (KAP report, 4 Sep 2026)</p>
       <div class="hold-rows">${rows}</div>
       <div class="hold-agg fragment rise">
         <div class="hold-row hold-row--agg">

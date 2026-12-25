@@ -19,7 +19,7 @@ export default function dstkf({ content }) {
     <div class="dst-left">
       <div class="dst-hero panel-dark tilt-in">
         <div class="dst-mult num">≈<span data-count>49</span>×</div>
-        <p class="dst-hero-text"><strong>the IPO price. </strong>Listed in February 2025 at 46.98&nbsp;TL; valued at about 2,320&nbsp;TL a share in TLY’s portfolio on 31 August 2026.</p>
+        <p class="dst-hero-text"><strong>the IPO price. </strong>Listed in February 2025 at 46.98&nbsp;TL; valued at about 2,320&nbsp;TL a share in TLY’s portfolio on 4 September 2026.</p>
         <div class="dst-cols" aria-hidden="true">
           <div class="dst-col"><span class="vbar" style="--h:${short.toFixed(1)}px;--c:#C9D3E3"></span><span class="dst-col-val num">46.98</span></div>
           <div class="dst-col"><span class="vbar" style="--h:${tall}px;--c:#F2A65A"></span><span class="dst-col-val num">≈2,320</span></div>
@@ -32,7 +32,7 @@ export default function dstkf({ content }) {
       <div class="dst-table-wrap fragment rise">
         <table class="dst-table">
           <thead>
-            <tr><th>Implied valuation (31 Aug 2026)</th><th>DSTKF</th><th>Sector median*</th><th class="logviz-head"><span>1×</span><span>10×</span><span>100×</span><span>1,000×</span></th></tr>
+            <tr><th>Implied valuation (4 Sep 2026)</th><th>DSTKF</th><th>Sector median*</th><th class="logviz-head"><span>1×</span><span>10×</span><span>100×</span><span>1,000×</span></th></tr>
           </thead>
           <tbody>
             <tr><td>Market value</td><td class="num hot">≈773 bn TL</td><td class="num">–</td><td></td></tr>
@@ -71,7 +71,7 @@ export default function dstkf({ content }) {
     title: 'Destek Faktoring: price versus fundamentals',
     body,
     source:
-      'Sources: Destek Faktoring, IPO Assumptions Realisation Report No. 8 (KAP, 23 Nov 2026); TLY portfolio, 31 Aug 2026 (fon.org.tr). *Domestic peers in the IPO report. Market value assumes 333.3 m shares.',
+      'Sources: Destek Faktoring, IPO Assumptions Realisation Report No. 8 (KAP, 23 Nov 2026); TLY portfolio report, 4 Sep 2026 (KAP). *Domestic peers in the IPO report. Market value assumes 333.3 m shares.',
     notes: content[6].notes,
   });
 }

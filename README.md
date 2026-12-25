@@ -26,7 +26,7 @@ warnings and the policy response.
 | Money market risk | TP2 lent via repo at 43%, above the CBRT’s 40% overnight lending ceiling (policy rate 37%); one-year return +60.4% |
 | Market impact | September 2026: BIST 30 −9.8%, BIST 100 −16.65%, BIST All-100 ≈−35% |
 
-≈ marks estimates. DSTKF price, market value and multiples are derived from TLY’s 31 Aug 2026 portfolio
+≈ marks estimates. DSTKF price, market value and multiples are derived from TLY’s 4 Sep 2026 portfolio
 valuation and assume 333.3 m shares.
 
 ## Sources

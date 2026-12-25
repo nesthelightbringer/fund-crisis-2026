@@ -123,7 +123,7 @@ Dördüncü adım: yüksek getiri yeni yatırımcı çekiyor; gelen nakit, ilk g
 <!-- Slide number: 5 -->
 INSIDE THE FUNDS · TLY
 Tera’s flagship hedge fund: five stocks, little cash
-Largest holdings, % of fund (KAP report, week of 31 Aug 2026)
+Largest holdings, % of fund (KAP report, 4 Sep 2026)
 87% in shares
 !
 Almost no cash buffer: reverse repo 2.7%, deposits 0.5% (17 Sep)
@@ -154,7 +154,7 @@ Sources: KAP portfolio reports via Fintables, FVT and Fonoloji; YatırımX analy
 5
 
 ### Notes:
-Şimdi fonların içine bakalım. TLY, Tera Portföy’ün en büyük serbest fonu. 31 Ağustos haftasının KAP raporuna göre en büyük pozisyon yüzde 25 ile Destek Faktoring, ardından yüzde 20 ile Özata Denizcilik. TEHOL ve TRHOL ise Tera grubunun kendi holdingleri.
+Şimdi fonların içine bakalım. TLY, Tera Portföy’ün en büyük serbest fonu. 4 Eylül tarihli KAP raporuna göre en büyük pozisyon yüzde 25 ile Destek Faktoring, ardından yüzde 20 ile Özata Denizcilik. TEHOL ve TRHOL ise Tera grubunun kendi holdingleri.
 
 İlk beş hisse birlikte fonun yaklaşık yüzde 75’i. Yeni Rehber’e göre portföyün yüzde 5’ini aşan pozisyonların toplamı en fazla yüzde 20 olabilir; TLY bunun neredeyse dört katındaydı.
 
@@ -166,7 +166,7 @@ VİOP teminatı ise fonun sadece binde 2’si; asıl kaldıraç repodan geliyor.
 INSIDE THE FUNDS · TLY’S LARGEST HOLDING
 Destek Faktoring: price versus fundamentals
 ≈49×
-the IPO price. Listed in February 2025 at 46.98 TL; valued at about 2,320 TL a share in TLY’s portfolio on 31 August 2026.
+the IPO price. Listed in February 2025 at 46.98 TL; valued at about 2,320 TL a share in TLY’s portfolio on 4 September 2026.
 Fundamentals fell behind
 Company report: 9M 2026 vs the 2026 forecast behind the IPO price
 Net profit: 35% of forecast
@@ -174,20 +174,20 @@ Factoring receivables: 53% of forecast
 Non-performing receivables: 3.8 bn TL vs 86 m TL forecast (≈45×)
 IPO projections used Tera Yatırım’s estimates: the group whose funds later held the stock.
 
-| Implied valuation (31 Aug 2026) | DSTKF | Sector median* |
+| Implied valuation (4 Sep 2026) | DSTKF | Sector median* |
 | --- | --- | --- |
 | Market value | ≈773 bn TL | – |
 | Price / book value | ≈57× | 1.4× |
 | Price / earnings (9M 2026, annualised) | ≈395× | 4.7× |
 | Share of free float held by TLY | ≈32% | – |
 
-Sources: Destek Faktoring, IPO Assumptions Realisation Report No. 8 (KAP, 23 Nov 2026); TLY portfolio, 31 Aug 2026 (fon.org.tr). *Domestic peers in the IPO report. Market value assumes 333.3 m shares.
+Sources: Destek Faktoring, IPO Assumptions Realisation Report No. 8 (KAP, 23 Nov 2026); TLY portfolio report, 4 Sep 2026 (KAP). *Domestic peers in the IPO report. Market value assumes 333.3 m shares.
 6
 
 ### Notes:
 TLY’nin en büyük hissesi Destek Faktoring. Kaynak, şirketin KAP’a koyduğu 8 numaralı Gerçekleşme Raporu: halka arz fiyatının dayandığı varsayımlar tutmuş mu, onu gösteriyor.
 
-Şirket Şubat 2025’te 46,98 liradan halka arz edildi. 31 Ağustos 2026’da TLY portföyünde hisse yaklaşık 2.320 liradan değerleniyordu: halka arz fiyatının yaklaşık 49 katı. Bu fiyattan piyasa değeri yaklaşık 773 milyar lira; özkaynak 13,7 milyar lira, yani piyasa değeri/defter değeri yaklaşık 57 kat, sektör medyanı 1,4. Fiyat/kazanç yaklaşık 395 kat, sektör medyanı 4,7. TLY tek başına halka açık payların yaklaşık üçte birini tutuyordu.
+Şirket Şubat 2025’te 46,98 liradan halka arz edildi. 4 Eylül 2026’da TLY portföyünde hisse yaklaşık 2.320 liradan değerleniyordu: halka arz fiyatının yaklaşık 49 katı. Bu fiyattan piyasa değeri yaklaşık 773 milyar lira; özkaynak 13,7 milyar lira, yani piyasa değeri/defter değeri yaklaşık 57 kat, sektör medyanı 1,4. Fiyat/kazanç yaklaşık 395 kat, sektör medyanı 4,7. TLY tek başına halka açık payların yaklaşık üçte birini tutuyordu.
 
 Sağda temeller: net kâr, halka arzdaki 2026 tahmininin yüzde 35’inde, faktoring alacakları yüzde 53’ünde. Takipteki alacaklar 86 milyon lira tahmin edilmişken 3,8 milyar lira, yaklaşık 45 kat. Projeksiyonlar, raporun ifadesiyle, şirket yönetimi ile Tera Yatırım’ın tahminlerine dayanıyor; yani hisseyi sonra fonlarında toplayan grubun.
 
