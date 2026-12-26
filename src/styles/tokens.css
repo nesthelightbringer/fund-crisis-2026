@@ -1,0 +1,28 @@
+/* Shared design tokens for Fund Crisis 2026 (deck and research monograph).
+   Warm paper ground, institutional navy headings, crimson reserved for crash/loss data. */
+
+:root {
+  --paper: #f6f1e7;
+  --paper-2: #ece4d4;
+  --paper-3: #e2d8c4;
+  --navy: #14213d;
+  --navy-2: #1f2f55;
+  --text: #262f40;
+  --muted: #545d6c;
+  --line: #d3c8b4;
+  --red: #b3261e;
+  --red-soft: #f3dcd6;
+  --amber: #9a5209;        /* amber for text on paper (contrast 5.20:1) */
+  --amber-bright: #f2a65a; /* amber on navy (contrast 7.89:1) */
+  --blue: #2f5d8a;
+  --gray: #5b6472;
+  --green: #1f7a4d;
+  --pale: #c9d3e3;
+  --on-navy: #e4e9f1;
+
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --sans: 'Inter', 'Segoe UI', Arial, sans-serif;
+  --mono: 'JetBrains Mono', Consolas, 'Courier New', monospace;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

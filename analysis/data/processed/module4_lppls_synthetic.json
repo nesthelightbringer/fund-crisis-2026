@@ -1,0 +1,22 @@
+{
+ "rassal": {
+  "nitelikli_pencere_payi": 0.013,
+  "en_az_bir": 0.067,
+  "tc_sinirda": 0.54
+ },
+ "sabit_0.005": {
+  "nitelikli_pencere_payi": 0.043,
+  "en_az_bir": 0.193,
+  "tc_sinirda": 0.547
+ },
+ "sabit_0.01": {
+  "nitelikli_pencere_payi": 0.082,
+  "en_az_bir": 0.333,
+  "tc_sinirda": 0.557
+ },
+ "hizlanan_x10": {
+  "nitelikli_pencere_payi": 0.193,
+  "en_az_bir": 0.573,
+  "tc_sinirda": 0.538
+ }
+}

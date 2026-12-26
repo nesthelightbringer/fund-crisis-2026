@@ -4,6 +4,7 @@ const rules = [
   ['Stake in a company whose free float is below 25%', 'At most 8% of its circulating shares'],
   ['Companies with a higher free float', 'Cap steps down to 6%, 4% and 2%', 'stairs'],
   ['Positions each above 5% of the portfolio', 'Together at most 20% of the portfolio'],
+  ['BIST 30 shares held by these funds', 'Not counted in the limits above'],
   ['Related parties, valuation, money market funds', 'Stricter rules and disclosure'],
 ];
 

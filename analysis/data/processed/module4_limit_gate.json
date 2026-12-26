@@ -1,0 +1,77 @@
+{
+ "T": 385,
+ "N": 1000,
+ "esik": {
+  "0.05": 1.565,
+  "0.1": 1.745,
+  "0.15": 1.811,
+  "0.2": 1.993
+ },
+ "sonuc": [
+  {
+   "ad": "garch",
+   "limit_gunu": 0.141,
+   "red": 0.046
+  },
+  {
+   "ad": "oynaklik_kaymasi",
+   "limit_gunu": 0.155,
+   "red": 0.06
+  },
+  {
+   "ad": "normal",
+   "limit_gunu": 0.156,
+   "red": 0.006
+  },
+  {
+   "ad": "garch_surukl_0.001",
+   "limit_gunu": 0.142,
+   "red": 0.036
+  },
+  {
+   "ad": "sabit_suruklenme_0.01",
+   "limit_gunu": 0.158,
+   "red": 0.196
+  },
+  {
+   "ad": "konveks_x4_60g",
+   "limit_gunu": 0.156,
+   "red": 0.396
+  },
+  {
+   "ad": "konveks_x10_120g",
+   "limit_gunu": 0.163,
+   "red": 0.696
+  },
+  {
+   "ad": "konveks_x10_240g",
+   "limit_gunu": 0.152,
+   "red": 0.406
+  },
+  {
+   "ad": "konveks_x40_240g",
+   "limit_gunu": 0.158,
+   "red": 0.868
+  },
+  {
+   "ad": "dogru_x4_60g",
+   "limit_gunu": 0.152,
+   "red": 0.25
+  },
+  {
+   "ad": "dogru_x10_120g",
+   "limit_gunu": 0.152,
+   "red": 0.418
+  },
+  {
+   "ad": "dogru_x10_240g",
+   "limit_gunu": 0.148,
+   "red": 0.216
+  },
+  {
+   "ad": "dogru_x40_240g",
+   "limit_gunu": 0.156,
+   "red": 0.476
+  }
+ ]
+}

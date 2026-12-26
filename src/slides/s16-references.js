@@ -33,6 +33,7 @@ export default function references({ content, extraRefs = [] }) {
   <header class="sl-head">
     <p class="eyebrow">REFERENCES</p>
     <h2 class="title">Sources</h2>
+    ${__BUILD__ === 'public' ? '<p class="refs-more"><a href="./research/">Read the research behind this deck</a></p>' : ''}
   </header>
   <div class="sl-body">
     <ul class="ref-list">

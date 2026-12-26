@@ -25,6 +25,14 @@ if (mode === 'public') {
   else { const b = fs.readFileSync(og); if (b.readUInt32BE(16) !== 1200 || b.readUInt32BE(20) !== 630) errors.push('og-image.png must be 1200×630'); }
   const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   for (const p of ['og:title', 'og:image', 'twitter:card', 'rel="canonical"']) if (!html.includes(p)) errors.push(`index.html missing ${p}`);
+  const researchPath = path.join(dir, 'research', 'index.html');
+  if (!fs.existsSync(researchPath)) errors.push('research/index.html missing');
+  else {
+    const rHtml = fs.readFileSync(researchPath, 'utf8');
+    if (rHtml.includes('<!--RESEARCH_CONTENT-->')) errors.push('research/index.html placeholder was not replaced');
+    if (/\b(NaN|undefined)\b/.test(rHtml)) errors.push('research/index.html contains NaN or undefined');
+    if (!rHtml.includes('rel="canonical"') || !rHtml.includes('/research/')) errors.push('research/index.html missing research canonical URL');
+  }
   console.log(hasRules ? 'content rules: loaded' : 'content rules: not available here, structural checks only');
 }
 

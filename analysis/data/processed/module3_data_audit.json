@@ -1,0 +1,154 @@
+{
+ "2026-07-31": {
+  "toplam_tl": 1103886007388.8398,
+  "kapsam": 0.6034990699308733,
+  "yayimlanan_tavan": 0.6034990699308733,
+  "karar": "alt sınır",
+  "durum_payi": {
+   "TEFAS'ta yok": 0.0,
+   "bildirim bulunamadı": 0.14339249265220852,
+   "eksiz bildirim, metni açılmadı": 0.1789743122237962,
+   "eksiz bildirim, muafiyet metni okundu": 0.07413412519312214,
+   "okundu": 0.6034990699308733
+  },
+  "durum_fon": {
+   "eksiz bildirim, metni açılmadı": 55,
+   "okundu": 48,
+   "bildirim bulunamadı": 25,
+   "TEFAS'ta yok": 2,
+   "eksiz bildirim, muafiyet metni okundu": 1
+  },
+  "kurucu_kapsami": {
+   "A1 CAPITAL": 0.40793421530510715,
+   "ATLAS": 0.7562988624750148,
+   "BULLS": 0.17454215755883581,
+   "HEDEF": 0.26543593942145605,
+   "PARDUS": 0.05376937807959154,
+   "PUSULA": 0.4415138506413568,
+   "TERA": 0.9726444900557463
+  },
+  "tefas_hisse": {
+   "okunan_hisse_tl": 197350116994.904,
+   "okunmayan_hisse_tl": 501644693614.37836,
+   "okunmayan_borc_tl": 84024713321.6005,
+   "hisse_kapsami": 0.28233416614764667,
+   "kurucu": {
+    "A1 CAPITAL": {
+     "okunan": 46044596.36392,
+     "okunmayan": 1261832134.7498689,
+     "okunmayan_borc": 246838368.45250297
+    },
+    "ATLAS": {
+     "okunan": 14924250272.646759,
+     "okunmayan": 22144081476.405884,
+     "okunmayan_borc": 1998535058.558526
+    },
+    "BULLS": {
+     "okunan": 4358434031.8386345,
+     "okunmayan": 20184403406.178555,
+     "okunmayan_borc": 677636370.705181
+    },
+    "HEDEF": {
+     "okunan": 1370736440.674393,
+     "okunmayan": 130652755915.48615,
+     "okunmayan_borc": 5893020378.74861
+    },
+    "PARDUS": {
+     "okunan": 2060964728.8389115,
+     "okunmayan": 81009590587.01857,
+     "okunmayan_borc": 7749117259.2464905
+    },
+    "PUSULA": {
+     "okunan": 11476751.983283998,
+     "okunmayan": 232119314155.4943,
+     "okunmayan_borc": 62429839836.52247
+    },
+    "TERA": {
+     "okunan": 174578210172.55807,
+     "okunmayan": 14272715939.045095,
+     "okunmayan_borc": 5029726049.366697
+    }
+   }
+  },
+  "ilk_yayin": "2026-08-03 18:14:56",
+  "son_yayin": "2026-08-10 17:19:01",
+  "kesimden_sonra_yayimlanan": 0
+ },
+ "2026-08-31": {
+  "toplam_tl": 1264942626231.3296,
+  "kapsam": 0.6648373150002089,
+  "yayimlanan_tavan": 0.6648582331016242,
+  "karar": "alt sınır",
+  "durum_payi": {
+   "TEFAS'ta yok": 0.0,
+   "bildirim bulunamadı": 0.24863596440940328,
+   "eksiz bildirim, metni açılmadı": 0.07591163624292269,
+   "eksiz bildirim, muafiyet metni okundu": 0.010594166246050163,
+   "okundu": 0.6648373150002089,
+   "yayımlandı, indirilemedi": 2.0918101415266107e-05
+  },
+  "durum_fon": {
+   "eksiz bildirim, metni açılmadı": 48,
+   "okundu": 47,
+   "bildirim bulunamadı": 32,
+   "TEFAS'ta yok": 2,
+   "eksiz bildirim, muafiyet metni okundu": 1,
+   "yayımlandı, indirilemedi": 1
+  },
+  "kurucu_kapsami": {
+   "A1 CAPITAL": 0.19586877473711767,
+   "ATLAS": 0.7629892841257926,
+   "BULLS": 0.17440503170932742,
+   "HEDEF": 0.4151427747648814,
+   "PARDUS": 0.1265988771227107,
+   "PUSULA": 0.3983405594237538,
+   "TERA": 0.9768090149909581
+  },
+  "tefas_hisse": {
+   "okunan_hisse_tl": 317535138993.08386,
+   "okunmayan_hisse_tl": 490136483919.9631,
+   "okunmayan_borc_tl": 98332810711.13826,
+   "hisse_kapsami": 0.39314881194887463,
+   "kurucu": {
+    "A1 CAPITAL": {
+     "okunan": 31803398.114736006,
+     "okunmayan": 3436043158.409383,
+     "okunmayan_borc": 673685606.036044
+    },
+    "ATLAS": {
+     "okunan": 18376550837.37212,
+     "okunmayan": 21467282863.908283,
+     "okunmayan_borc": 2017119259.012209
+    },
+    "BULLS": {
+     "okunan": 3827007941.8844824,
+     "okunmayan": 18675337267.385048,
+     "okunmayan_borc": 761343899.5549369
+    },
+    "HEDEF": {
+     "okunan": 1644761940.420396,
+     "okunmayan": 66143627596.05589,
+     "okunmayan_borc": 5611679505.250554
+    },
+    "PARDUS": {
+     "okunan": 7004495529.899761,
+     "okunmayan": 73687657522.70071,
+     "okunmayan_borc": 7494484207.885986
+    },
+    "PUSULA": {
+     "okunan": 0.0,
+     "okunmayan": 291047350916.912,
+     "okunmayan_borc": 77236915409.69875
+    },
+    "TERA": {
+     "okunan": 286650519345.3924,
+     "okunmayan": 15679184594.5917,
+     "okunmayan_borc": 4537582823.699786
+    }
+   }
+  },
+  "ilk_yayin": "2026-09-02 11:02:16",
+  "son_yayin": "2026-09-08 17:11:30",
+  "kesimden_sonra_yayimlanan": 47
+ }
+}

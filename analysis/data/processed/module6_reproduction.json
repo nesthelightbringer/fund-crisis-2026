@@ -1,0 +1,278 @@
+{
+  "kabul": {
+    "artik_getiri_1e5": true,
+    "ara_satirlar_1e4": true,
+    "zincir_1_TL": true,
+    "uctan_uca_46_98": true,
+    "ders_kitabi_temettu_esitligi": true
+  },
+  "uctan_uca_fiyat": 46.97821904173186,
+  "uc_deger_payi": 0.4524114791634089,
+  "adimlar": [
+    {
+      "adim": "2024 ozkaynak",
+      "model": 4085053.75,
+      "rapor": 4085054,
+      "fark": -0.25,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2024 maliyet",
+      "model": 1554281.2508,
+      "rapor": 1554297,
+      "fark": -15.7492,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2024 artik",
+      "model": 506789.7492,
+      "rapor": 506774,
+      "fark": 15.7492,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2024 pd",
+      "model": 491794.7863,
+      "rapor": 491779,
+      "fark": 15.7863,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2025 ozkaynak",
+      "model": 6398894.9,
+      "rapor": 6398895,
+      "fark": -0.1,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2025 maliyet",
+      "model": 2137461.1767,
+      "rapor": 2137428,
+      "fark": 33.1767,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2025 artik",
+      "model": 897754.8233,
+      "rapor": 897788,
+      "fark": -33.1767,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2025 pd",
+      "model": 655134.9355,
+      "rapor": 655162,
+      "fark": -27.0645,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2026 ozkaynak",
+      "model": 9477491.3,
+      "rapor": 9477492,
+      "fark": -0.7,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2026 maliyet",
+      "model": 2798253.2238,
+      "rapor": 2798276,
+      "fark": -22.7762,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2026 artik",
+      "model": 1342668.7762,
+      "rapor": 1342647,
+      "fark": 21.7762,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2026 pd",
+      "model": 781257.3237,
+      "rapor": 781241,
+      "fark": 16.3237,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2027 ozkaynak",
+      "model": 12970417.6,
+      "rapor": 12970418,
+      "fark": -0.4,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2027 maliyet",
+      "model": 3315317.8003,
+      "rapor": 3315310,
+      "fark": 7.8003,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2027 artik",
+      "model": 1626931.1997,
+      "rapor": 1626939,
+      "fark": -7.8003,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2027 pd",
+      "model": 804638.2583,
+      "rapor": 804643,
+      "fark": -4.7417,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2028 ozkaynak",
+      "model": 18332702.45,
+      "rapor": 18332703,
+      "fark": -0.55,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2028 maliyet",
+      "model": 4082204.0019,
+      "rapor": 4082214,
+      "fark": -9.9981,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2028 artik",
+      "model": 3009867.9981,
+      "rapor": 3009859,
+      "fark": 8.9981,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "2028 pd",
+      "model": 7974188.2522,
+      "rapor": 7974133,
+      "fark": 55.2522,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "uç değer",
+      "model": 15147850.3652,
+      "rapor": 15147766,
+      "fark": 84.3652,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "indirgenmiş artık getiri toplamı",
+      "model": 10707013.5561,
+      "rapor": 10706960,
+      "fark": 53.5561,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "artık getiri özkaynak değeri",
+      "model": 14704240.5561,
+      "rapor": 14704187,
+      "fark": 53.5561,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "yurt içi F/K medyanı",
+      "model": 4.6917,
+      "rapor": 4.693238109870781,
+      "fark": -0.0016,
+      "birim": "x"
+    },
+    {
+      "adim": "yurt içi PD/DD medyanı",
+      "model": 1.3532,
+      "rapor": 1.3527678062817048,
+      "fark": 0.0004,
+      "birim": "x"
+    },
+    {
+      "adim": "yurt içi büyümeye göre düzeltilmiş F/K (5,7 × 2,4)",
+      "model": 13.68,
+      "rapor": 13.75566493067513,
+      "fark": -0.0757,
+      "birim": "x"
+    },
+    {
+      "adim": "yurt içi toplam (raporun ağırlıklı satırları)",
+      "model": 12271970,
+      "rapor": 12271970,
+      "fark": 0,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "yurt dışı F/K medyanı (basılı tablo)",
+      "model": 14.25,
+      "rapor": 13.965811739399944,
+      "fark": 0.2842,
+      "birim": "x"
+    },
+    {
+      "adim": "yurt dışı PD/DD medyanı (basılı tablo)",
+      "model": 2.1,
+      "rapor": 1.9324186492285778,
+      "fark": 0.1676,
+      "birim": "x"
+    },
+    {
+      "adim": "yurt dışı toplam (raporun ağırlıklı satırları)",
+      "model": 17042323,
+      "rapor": 17042323,
+      "fark": 0,
+      "birim": "bin TL"
+    },
+    {
+      "adim": "pazar yaklaşımı",
+      "model": 14657146345.0,
+      "rapor": 14657146345,
+      "fark": 0.0,
+      "birim": "TL"
+    },
+    {
+      "adim": "ağırlıklandırılmış değer",
+      "model": 14680666579.0,
+      "rapor": 14680666579,
+      "fark": 0.0,
+      "birim": "TL"
+    },
+    {
+      "adim": "iskontolu değer",
+      "model": 11744533263.2,
+      "rapor": 11744533263,
+      "fark": 0.2,
+      "birim": "TL"
+    },
+    {
+      "adim": "halka arz fiyatı",
+      "model": 46.98,
+      "rapor": 46.98,
+      "fark": 0.0,
+      "birim": "TL"
+    },
+    {
+      "adim": "halka arz büyüklüğü",
+      "model": 3914999984.34,
+      "rapor": 3914999984,
+      "fark": 0.34,
+      "birim": "TL"
+    },
+    {
+      "adim": "arz sonrası piyasa değeri",
+      "model": 15659999984.34,
+      "rapor": 15659999984,
+      "fark": 0.34,
+      "birim": "TL"
+    }
+  ],
+  "ozkaynak_maliyeti": {
+    "2024": 0.38047999999999993,
+    "2025": 0.33403598748261487,
+    "2026": 0.2952525236070611,
+    "2027": 0.2556060955415349,
+    "2028": 0.22267333542566758
+  },
+  "mekanik_duyarlilik_bin_TL": {
+    "rapor_mekanigi": 14704240.556082414,
+    "acilis_ozkaynagi": 19955316.755195614,
+    "kumulatif_iskonto": 13266321.772696733,
+    "ders_kitabi": 16823823.523869857
+  }
+}

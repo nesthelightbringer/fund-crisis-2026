@@ -1,0 +1,510 @@
+{
+ "ana_31tem": {
+  "fon_toplam_degeri": 222116113609.44,
+  "hisse_orani": 0.8184291117165217,
+  "ilk5": 0.6838599627825668,
+  "yuzde5_ustu_toplam": 0.6426902674889635,
+  "hhi_hisse": 0.2281719691346296,
+  "etkin_hisse_sayisi": 4.382659288924155,
+  "brut_tampon": 0.14634233687959922,
+  "net_tampon": 0.01894520188624964,
+  "repo_borcu": 0.10512507485570204,
+  "tarihsiz_not": "net tampon = ters repo + mevduat + hazır değer + alacak - repo - borç",
+  "etki_agirlikli": {
+   "0.5": 0.09438255587719084,
+   "1.0": 0.17765569879723633,
+   "1.5": 0.2513004489253958
+  },
+  "alfa_10": {
+   "dtl_agirlikli": 224.0171201528617,
+   "dtl_azami": 411.80229080142647,
+   "satilan_pay_3g": 0.03493014691379162,
+   "satilan_pay_10g": 0.10199327032349553,
+   "satilan_pay_20g": 0.1919770985086164,
+   "cikis10_net": {
+    "selale": 9.671471127174533,
+    "dilim": 40.78368067050237
+   },
+   "cikis10_brut": {
+    "selale": 0.0,
+    "dilim": 0.0
+   },
+   "cikis10_tamponsuz": {
+    "selale": 12.2439611748216,
+    "dilim": 50.31618314966072
+   },
+   "cikis25_net": {
+    "selale": 31.013919325132086,
+    "dilim": 116.25795539499347
+   },
+   "cikis25_brut": {
+    "selale": 12.740620013897153,
+    "dilim": 52.15657962431918
+   },
+   "cikis25_tamponsuz": {
+    "selale": 34.03089078086723,
+    "dilim": 125.79045787415181
+   },
+   "3_gunde_karsilanan_cikis_net": 0.04753305099703172
+  },
+  "alfa_20": {
+   "dtl_agirlikli": 112.00856007643085,
+   "dtl_azami": 205.90114540071323,
+   "satilan_pay_3g": 0.06532761698552413,
+   "satilan_pay_10g": 0.1919770985086164,
+   "satilan_pay_20g": 0.35062305230425994,
+   "cikis10_net": {
+    "selale": 4.835735563587266,
+    "dilim": 20.391840335251185
+   },
+   "cikis10_brut": {
+    "selale": 0.0,
+    "dilim": 0.0
+   },
+   "cikis10_tamponsuz": {
+    "selale": 6.1219805874108,
+    "dilim": 25.15809157483036
+   },
+   "cikis25_net": {
+    "selale": 15.506959662566043,
+    "dilim": 58.12897769749674
+   },
+   "cikis25_brut": {
+    "selale": 6.370310006948577,
+    "dilim": 26.07828981215959
+   },
+   "cikis25_tamponsuz": {
+    "selale": 17.015445390433616,
+    "dilim": 62.895228937075906
+   },
+   "3_gunde_karsilanan_cikis_net": 0.07241122542626931
+  }
+ },
+ "duyarlilik_31agu": {
+  "fon_toplam_degeri": 268781591425.07,
+  "hisse_orani": 0.7587189737730266,
+  "ilk5": 0.6673445063517458,
+  "yuzde5_ustu_toplam": 0.6673445063517458,
+  "hhi_hisse": 0.18663861885492206,
+  "etkin_hisse_sayisi": 5.357947921685597,
+  "brut_tampon": 0.16069742187515493,
+  "net_tampon": 0.12340557761217356,
+  "repo_borcu": 0.07085268044712427,
+  "tarihsiz_not": "net tampon = ters repo + mevduat + hazır değer + alacak - repo - borç",
+  "etki_agirlikli": {
+   "0.5": 0.07435673725396218,
+   "1.0": 0.1424440022178675,
+   "1.5": 0.20483245833621866
+  },
+  "alfa_10": {
+   "dtl_agirlikli": 144.15701213603433,
+   "dtl_azami": 208.12888793659454,
+   "satilan_pay_3g": 0.04526956579465386,
+   "satilan_pay_10g": 0.10730296866772636,
+   "satilan_pay_20g": 0.18672154641915892,
+   "cikis10_net": {
+    "selale": 0.0,
+    "dilim": 0.0
+   },
+   "cikis10_brut": {
+    "selale": 0.0,
+    "dilim": 0.0
+   },
+   "cikis10_tamponsuz": {
+    "selale": 12.921873844432245,
+    "dilim": 27.43161765173637
+   },
+   "cikis25_net": {
+    "selale": 17.419301182406777,
+    "dilim": 34.72689791785269
+   },
+   "cikis25_brut": {
+    "selale": 11.226845599362054,
+    "dilim": 24.497141784350656
+   },
+   "cikis25_tamponsuz": {
+    "selale": 39.24936784032429,
+    "dilim": 68.57904412934091
+   },
+   "3_gunde_karsilanan_cikis_net": 0.15775245611504385
+  },
+  "alfa_20": {
+   "dtl_agirlikli": 72.07850606801716,
+   "dtl_azami": 104.06444396829727,
+   "satilan_pay_3g": 0.07185530988311352,
+   "satilan_pay_10g": 0.18672154641915892,
+   "satilan_pay_20g": 0.3346999515941638,
+   "cikis10_net": {
+    "selale": 0.0,
+    "dilim": 0.0
+   },
+   "cikis10_brut": {
+    "selale": 0.0,
+    "dilim": 0.0
+   },
+   "cikis10_tamponsuz": {
+    "selale": 6.460936922216122,
+    "dilim": 13.715808825868185
+   },
+   "cikis25_net": {
+    "selale": 8.709650591203388,
+    "dilim": 17.363448958926345
+   },
+   "cikis25_brut": {
+    "selale": 5.613422799681027,
+    "dilim": 12.248570892175328
+   },
+   "cikis25_tamponsuz": {
+    "selale": 19.624683920162145,
+    "dilim": 34.28952206467046
+   },
+   "3_gunde_karsilanan_cikis_net": 0.17792356458683226
+  }
+ },
+ "kurucu_toplami": {
+  "31tem": {
+   "OZATD": {
+    "adet": 20809676.0,
+    "tly_adet": 19618096.0,
+    "dolasim_payi": 2.1896117561149095,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 218.40733799129805
+   },
+   "DSTKF": {
+    "adet": 16004147.0,
+    "tly_adet": 15681707.0,
+    "dolasim_payi": 0.18932350570982825,
+    "teminat_dolasim_payi": 0.3000827250634897,
+    "dtl_20": 37.964622944421755
+   },
+   "TEHOL": {
+    "adet": 486119419.0,
+    "tly_adet": 426782886.0,
+    "dolasim_payi": 0.429949386515656,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 73.55478917341725
+   },
+   "PEKGY": {
+    "adet": 1368944962.0,
+    "tly_adet": 1319899962.0,
+    "dolasim_payi": 0.40748473344247654,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 55.22129587996588
+   },
+   "TRHOL": {
+    "adet": 5868026.0,
+    "tly_adet": 4806533.0,
+    "dolasim_payi": 0.46861731352819036,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 93.09204442194127
+   },
+   "TERA": {
+    "adet": 53335402.32,
+    "tly_adet": 50802515.1,
+    "dolasim_payi": 0.22181493998752339,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 20.733676789978364
+   },
+   "ANELE": {
+    "adet": 54805762.0,
+    "tly_adet": 40281762.0,
+    "dolasim_payi": 0.4997926443364309,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 40.03589482860065
+   },
+   "SELEC": {
+    "adet": 22348244.0,
+    "tly_adet": 17792245.0,
+    "dolasim_payi": 0.2415269158469372,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 28.19919673871621
+   }
+  },
+  "31agu": {
+   "DSTKF": {
+    "adet": 29889888.0,
+    "tly_adet": 27193308.0,
+    "dolasim_payi": 0.3535870035081611,
+    "teminat_dolasim_payi": 0.2964011596023948,
+    "dtl_20": 108.42346274982194
+   },
+   "OZATD": {
+    "adet": 12295312.0,
+    "tly_adet": 10796711.0,
+    "dolasim_payi": 0.8443112411403647,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 85.25938345641215
+   },
+   "TEHOL": {
+    "adet": 934725320.0,
+    "tly_adet": 793372354.0,
+    "dolasim_payi": 0.6976564882245403,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 68.19131307267493
+   },
+   "TRHOL": {
+    "adet": 9063334.0,
+    "tly_adet": 5781678.0,
+    "dolasim_payi": 0.8338700892446407,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 163.13098259864412
+   },
+   "PEKGY": {
+    "adet": 1673878224.0,
+    "tly_adet": 1516925812.0,
+    "dolasim_payi": 0.576702230490956,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 52.657240384328844
+   },
+   "ANELE": {
+    "adet": 96429330.0,
+    "tly_adet": 42596714.0,
+    "dolasim_payi": 1.2385441257690382,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 79.97213355250031
+   },
+   "SELEC": {
+    "adet": 41789172.0,
+    "tly_adet": 15291840.0,
+    "dolasim_payi": 0.4516332392360305,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 44.07855009750579
+   },
+   "BIGEN": {
+    "adet": 62499251.0,
+    "tly_adet": 25388466.0,
+    "dolasim_payi": 0.4164459543289909,
+    "teminat_dolasim_payi": NaN,
+    "dtl_20": 74.12979976181573
+   }
+  }
+ },
+ "tp2_dstkf_repo": {
+  "2026-07-31": {
+   "repo_tutari": 44787965618.26963,
+   "faiz": 59.50000000000055,
+   "teminat_degeri": 43199989079.0,
+   "teminat_bolu_borc": 0.9645445709054069,
+   "fon_payi": 0.24959222737802123
+  },
+  "2026-08-31": {
+   "repo_tutari": 50982137258.74024,
+   "faiz": 58.8999999999992,
+   "teminat_degeri": 52141074018.0,
+   "teminat_bolu_borc": 1.0227322121349685,
+   "fon_payi": 0.24934016762598663
+  }
+ },
+ "amihud": {
+  "birim": "|günlük log getiri| / milyar TL, medyan",
+  "hisseler": {
+   "OZATD": {
+    "ocak_2026_sonu": 0.28615389313889683,
+    "ocak_2026_sonu_yuzdelik": 55.23648648648649,
+    "kesim_oncesi": 0.017263970198619485,
+    "kesim_oncesi_yuzdelik": 7.201309328968904,
+    "kriz": 472.3872667900131,
+    "kriz_yuzdelik": 99.84076433121018,
+    "kriz_kat": 27362.60902650235
+   },
+   "DSTKF": {
+    "ocak_2026_sonu": 0.011667270322690961,
+    "ocak_2026_sonu_yuzdelik": 5.574324324324325,
+    "kesim_oncesi": 0.01284601183579501,
+    "kesim_oncesi_yuzdelik": 5.564648117839607,
+    "kriz": 134.87143044763684,
+    "kriz_yuzdelik": 98.72611464968153,
+    "kriz_kat": 10499.089691932388
+   },
+   "TEHOL": {
+    "ocak_2026_sonu": 0.008468183110478578,
+    "ocak_2026_sonu_yuzdelik": 4.222972972972973,
+    "kesim_oncesi": 0.005680281807896028,
+    "kesim_oncesi_yuzdelik": 2.9459901800327333,
+    "kriz": 203.8938360396403,
+    "kriz_yuzdelik": 99.04458598726114,
+    "kriz_kat": 35895.02122169576
+   },
+   "PEKGY": {
+    "ocak_2026_sonu": 0.004135381840252534,
+    "ocak_2026_sonu_yuzdelik": 2.364864864864865,
+    "kesim_oncesi": 0.0027424903310404565,
+    "kesim_oncesi_yuzdelik": 1.6366612111292964,
+    "kriz": 35.18521784392576,
+    "kriz_yuzdelik": 96.3375796178344,
+    "kriz_kat": 12829.659760578648
+   },
+   "TERA": {
+    "ocak_2026_sonu": 0.011027469434720211,
+    "ocak_2026_sonu_yuzdelik": 5.236486486486487,
+    "kesim_oncesi": 0.007057006790647195,
+    "kesim_oncesi_yuzdelik": 4.091653027823241,
+    "kriz": 115.46846088882708,
+    "kriz_yuzdelik": 98.56687898089172,
+    "kriz_kat": 16362.2431314449
+   },
+   "TRHOL": {
+    "ocak_2026_sonu": 0.11202114530335247,
+    "ocak_2026_sonu_yuzdelik": 27.533783783783782,
+    "kesim_oncesi": 0.06301259662679212,
+    "kesim_oncesi_yuzdelik": 18.00327332242226,
+    "kriz": 1199.3123745702735,
+    "kriz_yuzdelik": 100.0,
+    "kriz_kat": 19032.898797576956
+   }
+  },
+  "evren_medyan_kriz_kati": 2.833841464478836,
+  "evren_n": 610
+ },
+ "taban_kilidi_kesim_oncesi": {
+  "DSTKF": [
+   "2026-07-14",
+   "2026-07-16",
+   "2026-07-17",
+   "2026-08-28"
+  ],
+  "PEKGY": [
+   "2026-08-31",
+   "2026-09-01"
+  ],
+  "TEHOL": [
+   "2026-08-25",
+   "2026-08-26"
+  ]
+ },
+ "post_hoc_kriz": {
+  "DSTKF": {
+   "seans": 20,
+   "taban_kilidi": 20,
+   "fiyat_16eyl": 2448.0,
+   "son_fiyat": 299.5,
+   "son_gun": "2026-10-14",
+   "dusus": -0.8776552287581699,
+   "islem_adedi": 261477.00157596922,
+   "tum_hacim_bolu_tly_pozisyonu": 0.009615490751473459,
+   "model_etki_y1": 0.20655387158234206,
+   "dususu_aciklayan_y": 9.08032832209619,
+   "medyan_hacim_bolu_adv": 0.0002716984818972323
+  },
+  "OZATD": {
+   "seans": 21,
+   "taban_kilidi": 21,
+   "fiyat_16eyl": 4482.5,
+   "son_fiyat": 493.75,
+   "son_gun": "2026-10-15",
+   "dusus": -0.8898494143892917,
+   "islem_adedi": 7523.003654817214,
+   "tum_hacim_bolu_tly_pozisyonu": 0.0006967866098126748,
+   "model_etki_y1": 0.14884183398091888,
+   "dususu_aciklayan_y": 13.687910945621528,
+   "medyan_hacim_bolu_adv": 6.384116827445387e-05
+  },
+  "PEKGY": {
+   "seans": 21,
+   "taban_kilidi": 17,
+   "fiyat_16eyl": 10.53,
+   "son_fiyat": 1.2,
+   "son_gun": "2026-10-15",
+   "dusus": -0.886039886039886,
+   "islem_adedi": 3405671741.8141418,
+   "tum_hacim_bolu_tly_pozisyonu": 2.2451142401775823,
+   "model_etki_y1": 0.06523386705487222,
+   "dususu_aciklayan_y": 32.19599742401624,
+   "medyan_hacim_bolu_adv": 0.0011444694563537386
+  },
+  "TEHOL": {
+   "seans": 21,
+   "taban_kilidi": 21,
+   "fiyat_16eyl": 43.04,
+   "son_fiyat": 4.75,
+   "son_gun": "2026-10-15",
+   "dusus": -0.8896375464684014,
+   "islem_adedi": 22556654.066213507,
+   "tum_hacim_bolu_tly_pozisyonu": 0.028431358809628382,
+   "model_etki_y1": 0.1045101863986968,
+   "dususu_aciklayan_y": 19.966450386609495,
+   "medyan_hacim_bolu_adv": 0.0002065020658947613
+  },
+  "TERA": {
+   "seans": 21,
+   "taban_kilidi": 20,
+   "fiyat_16eyl": 201.6,
+   "son_fiyat": 24.66,
+   "son_gun": "2026-10-15",
+   "dusus": -0.8776785714285714,
+   "islem_adedi": 2254695.99849162,
+   "tum_hacim_bolu_tly_pozisyonu": 0.4992528904255252,
+   "model_etki_y1": 0.020929184008125823,
+   "dususu_aciklayan_y": 99.33680847596439,
+   "medyan_hacim_bolu_adv": 0.0002956393545375917
+  },
+  "TRHOL": {
+   "seans": 21,
+   "taban_kilidi": 21,
+   "fiyat_16eyl": 4050.0,
+   "son_fiyat": 445.5,
+   "son_gun": "2026-10-15",
+   "dusus": -0.89,
+   "islem_adedi": 16943.002011577053,
+   "tum_hacim_bolu_tly_pozisyonu": 0.0029304644796159613,
+   "model_etki_y1": 0.1480766354310309,
+   "dususu_aciklayan_y": 13.773198332747807,
+   "medyan_hacim_bolu_adv": 0.00010032707841275282
+  }
+ },
+ "agustos_pozisyon_degisimi": {
+  "OZATD": {
+   "degisim_adet": -8821385.0,
+   "degisim_yuzde": -0.4496555119314331,
+   "hacme_orani": 0.5443213345893488
+  },
+  "DSTKF": {
+   "degisim_adet": 11511601.0,
+   "degisim_yuzde": 0.734078311755219,
+   "hacme_orani": 0.3817194622875199
+  },
+  "TEHOL": {
+   "degisim_adet": 366589468.0,
+   "degisim_yuzde": 0.8589600942901914,
+   "hacme_orani": 0.3011927944229932
+  },
+  "PEKGY": {
+   "degisim_adet": 197025850.0,
+   "degisim_yuzde": 0.149273320457903,
+   "hacme_orani": 0.05900334801288415
+  },
+  "TERA": {
+   "degisim_adet": -46286375.0,
+   "degisim_yuzde": -0.9111040055573941,
+   "hacme_orani": 0.13339413013803667
+  },
+  "TRHOL": {
+   "degisim_adet": 975145.0,
+   "degisim_yuzde": 0.20287908145018457,
+   "hacme_orani": 0.13634122167260138
+  }
+ },
+ "gerceklesen_akim": {
+  "donem": "31 Ağu → 16 Eyl",
+  "pay_degisimi": -0.20929217589554971,
+  "net_akim": -59807155048.72011,
+  "en_kotu_gun": "2026-09-02",
+  "en_kotu_gun_pay": -0.08176580170158787
+ },
+ "panelde_olmayan": {
+  "2026-07-31": {},
+  "2026-08-31": {
+   "CITAS": 1736064.0
+  }
+ },
+ "acceptance_checks": {
+  "sizinti_ana_tablo_degismedi": true,
+  "rapor_fiyati_borsa_kapanisina_esit": true,
+  "panelde_olmayan_agirlik_binde_1_alti": true,
+  "adet_carpi_fiyat_degere_esit": true,
+  "tly_hisse_toplami_mutabik": true,
+  "tly_bilanco_kapaniyor": true,
+  "adv_20_gun_tam_ilk6": true,
+  "tumu_gecti": true
+ }
+}

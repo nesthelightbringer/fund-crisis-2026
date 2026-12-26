@@ -145,18 +145,21 @@ PEKGY · Peker GYO
 In July, ≈14% of the fund was reverse repo with Tera Yatırım at 43%
 Top five together
 74.9%
+Top five without DSTKF*
+49.5%
 VİOP: marginal
 i
 Futures margin only 0.18% of the fund; the leverage came from repo
 New Guide limit
 20%
-Sources: KAP portfolio reports via Fintables, FVT and Fonoloji; YatırımX analysis of the 31 Jul 2026 report. Risk value 7 of 7.
+*The limit does not count BIST 30 shares. DSTKF was in the BIST 30 until 1 October 2026.
+Sources: KAP portfolio reports via Fintables, FVT and Fonoloji; YatırımX analysis of the 31 Jul 2026 report; SPK Fund Guide, art. 4.3 (28 Aug 2026); Borsa İstanbul index changes for Q4 2026. Risk value 7 of 7.
 5
 
 ### Notes:
 Şimdi fonların içine bakalım. TLY, Tera Portföy’ün en büyük serbest fonu. 4 Eylül tarihli KAP raporuna göre en büyük pozisyon yüzde 25 ile Destek Faktoring, ardından yüzde 20 ile Özata Denizcilik. TEHOL ve TRHOL ise Tera grubunun kendi holdingleri.
 
-İlk beş hisse birlikte fonun yaklaşık yüzde 75’i. Yeni Rehber’e göre portföyün yüzde 5’ini aşan pozisyonların toplamı en fazla yüzde 20 olabilir; TLY bunun neredeyse dört katındaydı.
+İlk beş hisse birlikte fonun yaklaşık yüzde 75’i. Yeni Rehber’e göre portföyün yüzde 5’ini aşan pozisyonların toplamı en fazla yüzde 20 olabilir. BIST 30 hisseleri bu hesaba girmiyor ve Destek Faktoring o sırada BIST 30’daydı. Onu çıkarınca kalan dört hisse yüzde 49,5 ediyor: sınırın yaklaşık iki buçuk katı.
 
 Sağda diğer sorunlar: fonun yüzde 87’si hisse, nakit tamponu neredeyse yok. Fon repo ile borçlanıp likit olmayan hisselerin üstüne kaldıraç eklemiş. Temmuz’da fonun yaklaşık yüzde 14’ü, grubun aracı kurumu Tera Yatırım’a yüzde 43 faizle verilen ters repodaydı.
 
@@ -257,6 +260,7 @@ The trigger: the 28 August Fund Guide
 | Stake in a company whose free float is below 25% | At most 8% of its circulating shares |
 | Companies with a higher free float | Cap steps down to 6%, 4% and 2% |
 | Positions each above 5% of the portfolio | Together at most 20% of the portfolio |
+| BIST 30 shares held by these funds | Not counted in the limits above |
 | Related parties, valuation, money market funds | Stricter rules and disclosure |
 
 Why it broke the model
@@ -269,7 +273,7 @@ Sources: SPK Board Decision 52/1589 (28 Aug 2026); Bianet; Fintables; Bloomberg 
 ### Notes:
 Kriz neden tam bu dönemde patladı? SPK 28 Ağustos’ta Fon Rehberi’ni kapsamlı biçimde güncelledi.
 
-Halka açıklığı yüzde 25’in altındaki bir şirkette serbest fon, dolaşımdaki payların en fazla yüzde 8’ine sahip olabilecek; halka açıklık arttıkça sınır yüzde 6, 4 ve 2’ye iniyor. Portföyün yüzde 5’inden büyük pozisyonların toplamı da yüzde 20’yi geçemeyecek. Amaç yoğunlaşma ve manipülasyon riskini azaltmaktı.
+Halka açıklığı yüzde 25’in altındaki bir şirkette serbest fon, dolaşımdaki payların en fazla yüzde 8’ine sahip olabilecek; halka açıklık arttıkça sınır yüzde 6, 4 ve 2’ye iniyor. Portföyün yüzde 5’inden büyük pozisyonların toplamı da yüzde 20’yi geçemeyecek. BIST 30 hisseleri bu sınırların dışında; o dönem BIST 30’da olan Destek Faktoring de bu yüzden kapsam dışıydı. Amaç yoğunlaşma ve manipülasyon riskini azaltmaktı.
 
 Ama yapı zaten kırılgandı: portföyler, fiyatı büyük ölçüde fonların kendi alımlarıyla oluşan likit olmayan hisselerdeydi. Kurallara uymak ya da iadeleri ödemek için satmak, o fiyatları düşürmek demekti.
 
@@ -443,6 +447,7 @@ Teşekkür ederim, sorularınızı alabilirim.
 <!-- Slide number: 16 -->
 REFERENCES
 Sources
+Read the research behind this deck
 SPK — Fund Guide 52/1589; bulletins 2026/60–63; press release (18 Sep)
 Market data — Haberturk, NTV, CNBC-e, Bloomberg HT
 CBRT — press releases 2026-38, 2026-41, 2026-45; MPC decision (10 Dec 2026)

@@ -45,6 +45,16 @@ export default function tly({ content }) {
     )
     .join('');
 
+  // Stacked bar without DSTKF (then in the BIST 30 and excluded from the Guide's 20% cap).
+  const nonBist30 = holdings.slice(1);
+  const nonSum = nonBist30.reduce((s, h) => s + h[2], 0);
+  const nonSegments = nonBist30
+    .map(
+      ([, , v, c, group], i) =>
+        `<span class="hbar hold-seg${group ? ' hbar--hatch' : ''}" style="--w:${((v / nonSum) * 100).toFixed(3)}%;--c:${c};--d:${220 + i * 120}ms"></span>`,
+    )
+    .join('');
+
   const body = `
   <div class="tly">
     <div class="tly-chart tilt-in">
@@ -56,6 +66,13 @@ export default function tly({ content }) {
           <span class="hold-track">
             <span class="hold-stack" style="width:${w(74.9)}">${segments}</span>
             <span class="hold-val num"><span data-count>74.9</span>%</span>
+          </span>
+        </div>
+        <div class="hold-row hold-row--agg">
+          <span class="hold-label"><strong>Top five without DSTKF*</strong></span>
+          <span class="hold-track">
+            <span class="hold-stack" style="width:${w(49.5)}">${nonSegments}</span>
+            <span class="hold-val num"><span data-count>49.5</span>%</span>
             <span class="limit-line" style="left:${w(20)}" aria-hidden="true"></span>
           </span>
         </div>
@@ -67,6 +84,7 @@ export default function tly({ content }) {
             <span class="limit-line" style="left:${w(20)}" aria-hidden="true"></span>
           </span>
         </div>
+        <p class="hold-note">*The limit does not count BIST 30 shares. DSTKF was in the BIST 30 until 1 October 2026.</p>
       </div>
     </div>
 
@@ -90,7 +108,7 @@ export default function tly({ content }) {
     title: 'Tera’s flagship hedge fund: five stocks, little cash',
     body,
     source:
-      'Sources: KAP portfolio reports via Fintables, FVT and Fonoloji; YatırımX analysis of the 31 Jul 2026 report. Risk value 7 of 7.',
+      'Sources: KAP portfolio reports via Fintables, FVT and Fonoloji; YatırımX analysis of the 31 Jul 2026 report; SPK Fund Guide, art. 4.3 (28 Aug 2026); Borsa İstanbul index changes for Q4 2026. Risk value 7 of 7.',
     notes: content[5].notes,
   });
 }

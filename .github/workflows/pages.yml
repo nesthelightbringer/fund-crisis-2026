@@ -45,7 +45,7 @@ jobs:
         uses: actions/deploy-pages@v4
       - name: Smoke test (200 OK)
         run: |
-          for p in "" "og-image.png"; do
+          for p in "" "research/" "og-image.png"; do
             for i in $(seq 1 18); do
               code=$(curl -s -o /dev/null -w '%{http_code}' "${{ steps.deployment.outputs.page_url }}$p")
               [ "$code" = "200" ] && break; sleep 10

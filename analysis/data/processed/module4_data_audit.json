@@ -1,0 +1,362 @@
+{
+ "pencere": [
+  "2024-09-12",
+  "2026-08-31"
+ ],
+ "takvim_gun": 493,
+ "hisseler": {
+  "DSTKF": {
+   "panelde_ilk_gun": "2025-02-06",
+   "pencere_basi": "2025-02-13",
+   "T": 385,
+   "islem_gunu": 385,
+   "takvimde_eksik": 0,
+   "arz_kilit_gunu": 5,
+   "hacimsiz_gunler": [],
+   "sermaye_olaylari": [],
+   "limit_asan_getiri": [],
+   "tavan_gunu": 30,
+   "taban_gunu": 31,
+   "tek_fiyat_tavan": 0,
+   "tek_fiyat_taban": 9,
+   "hao_pd_bos_gun": 2,
+   "ay_sonu": 19,
+   "goreli_getiri_std": 0.0491,
+   "ay_sonu_mde": {
+    "son_gun": 0.028,
+    "son_eksi_ertesi": 0.0407
+   },
+   "acilis_seans": 64,
+   "acilis_aralik": [
+    "2026-04-21",
+    "2026-07-29"
+   ],
+   "acilis_kapanis_uyumsuz_gun": 1,
+   "eslesme": {
+    "pd": [
+     47.75,
+     13.7797
+    ],
+    "hacim": [
+     485.6853,
+     184.5063
+    ],
+    "oynaklik": [
+     0.0607,
+     0.0476
+    ]
+   },
+   "aday": 556,
+   "en_uzak": 1.967
+  },
+  "OZATD": {
+   "panelde_ilk_gun": "2024-09-05",
+   "pencere_basi": "2024-09-12",
+   "T": 493,
+   "islem_gunu": 493,
+   "takvimde_eksik": 0,
+   "arz_kilit_gunu": 5,
+   "hacimsiz_gunler": [],
+   "sermaye_olaylari": [],
+   "limit_asan_getiri": [],
+   "tavan_gunu": 23,
+   "taban_gunu": 8,
+   "tek_fiyat_tavan": 11,
+   "tek_fiyat_taban": 0,
+   "hao_pd_bos_gun": 2,
+   "ay_sonu": 24,
+   "goreli_getiri_std": 0.037,
+   "ay_sonu_mde": {
+    "son_gun": 0.0188,
+    "son_eksi_ertesi": 0.0271
+   },
+   "acilis_seans": 64,
+   "acilis_aralik": [
+    "2026-04-21",
+    "2026-07-29"
+   ],
+   "acilis_kapanis_uyumsuz_gun": 1,
+   "eslesme": {
+    "pd": [
+     5.8917,
+     4.8872
+    ],
+    "hacim": [
+     293.5692,
+     135.7204
+    ],
+    "oynaklik": [
+     0.0439,
+     0.0405
+    ]
+   },
+   "aday": 545,
+   "en_uzak": 1.288
+  },
+  "TEHOL": {
+   "panelde_ilk_gun": "2000-01-04",
+   "pencere_basi": "2024-09-12",
+   "T": 493,
+   "islem_gunu": 493,
+   "takvimde_eksik": 0,
+   "arz_kilit_gunu": 0,
+   "hacimsiz_gunler": [],
+   "sermaye_olaylari": [
+    {
+     "tarih": "2025-10-21",
+     "carpan": 1.9688,
+     "duzeltilmis_getiri": 0.1
+    }
+   ],
+   "limit_asan_getiri": [],
+   "tavan_gunu": 52,
+   "taban_gunu": 39,
+   "tek_fiyat_tavan": 4,
+   "tek_fiyat_taban": 11,
+   "hao_pd_bos_gun": 224,
+   "ay_sonu": 24,
+   "goreli_getiri_std": 0.0515,
+   "ay_sonu_mde": {
+    "son_gun": 0.0261,
+    "son_eksi_ertesi": 0.0377
+   },
+   "acilis_seans": 64,
+   "acilis_aralik": [
+    "2026-04-21",
+    "2026-07-29"
+   ],
+   "acilis_kapanis_uyumsuz_gun": 1,
+   "eslesme": {
+    "pd": [
+     4.3737,
+     6.1792
+    ],
+    "hacim": [
+     185.7918,
+     98.7223
+    ],
+    "oynaklik": [
+     0.0364,
+     0.0354
+    ]
+   },
+   "aday": 536,
+   "en_uzak": 0.877
+  },
+  "TRHOL": {
+   "panelde_ilk_gun": "2000-01-04",
+   "pencere_basi": "2024-09-12",
+   "T": 493,
+   "islem_gunu": 491,
+   "takvimde_eksik": 0,
+   "arz_kilit_gunu": 0,
+   "hacimsiz_gunler": [
+    "2025-09-01",
+    "2025-09-02"
+   ],
+   "sermaye_olaylari": [],
+   "limit_asan_getiri": [
+    {
+     "tarih": "2025-09-03",
+     "r": 0.3235
+    }
+   ],
+   "tavan_gunu": 69,
+   "taban_gunu": 23,
+   "tek_fiyat_tavan": 18,
+   "tek_fiyat_taban": 4,
+   "hao_pd_bos_gun": 247,
+   "ay_sonu": 24,
+   "goreli_getiri_std": 0.0535,
+   "ay_sonu_mde": {
+    "son_gun": 0.0271,
+    "son_eksi_ertesi": 0.0392
+   },
+   "acilis_seans": 64,
+   "acilis_aralik": [
+    "2026-04-21",
+    "2026-07-29"
+   ],
+   "acilis_kapanis_uyumsuz_gun": 1,
+   "eslesme": {
+    "pd": [
+     0.495,
+     0.8429
+    ],
+    "hacim": [
+     4.265,
+     9.3272
+    ],
+    "oynaklik": [
+     0.0262,
+     0.0264
+    ]
+   },
+   "aday": 536,
+   "en_uzak": 1.157
+  },
+  "PEKGY": {
+   "panelde_ilk_gun": "2018-02-21",
+   "pencere_basi": "2024-09-12",
+   "T": 493,
+   "islem_gunu": 493,
+   "takvimde_eksik": 0,
+   "arz_kilit_gunu": 0,
+   "hacimsiz_gunler": [],
+   "sermaye_olaylari": [
+    {
+     "tarih": "2024-12-09",
+     "carpan": 3.7323,
+     "duzeltilmis_getiri": -0.0337
+    },
+    {
+     "tarih": "2025-07-09",
+     "carpan": 1.2806,
+     "duzeltilmis_getiri": 0.0935
+    }
+   ],
+   "limit_asan_getiri": [],
+   "tavan_gunu": 41,
+   "taban_gunu": 20,
+   "tek_fiyat_tavan": 11,
+   "tek_fiyat_taban": 3,
+   "hao_pd_bos_gun": 2,
+   "ay_sonu": 24,
+   "goreli_getiri_std": 0.0418,
+   "ay_sonu_mde": {
+    "son_gun": 0.0212,
+    "son_eksi_ertesi": 0.0306
+   },
+   "acilis_seans": 64,
+   "acilis_aralik": [
+    "2026-04-21",
+    "2026-07-29"
+   ],
+   "acilis_kapanis_uyumsuz_gun": 1,
+   "eslesme": {
+    "pd": [
+     4.0458,
+     5.2208
+    ],
+    "hacim": [
+     185.4434,
+     95.0635
+    ],
+    "oynaklik": [
+     0.0386,
+     0.0382
+    ]
+   },
+   "aday": 536,
+   "en_uzak": 0.9
+  }
+ },
+ "kontrol": {
+  "fonlu": [
+   "ALKLC",
+   "ANELE",
+   "ARFYE",
+   "BIGEN",
+   "BIGTK",
+   "DITAS",
+   "DUNYH",
+   "EGEGY",
+   "EKSUN",
+   "IEYHO",
+   "ISKPL",
+   "KONKA",
+   "MANAS",
+   "METEN",
+   "ONCSM",
+   "PASEU",
+   "SELEC",
+   "SVGYO",
+   "TERA",
+   "UFUK",
+   "YUNSA"
+  ],
+  "bozuk_seri": [
+   "POLHO",
+   "QNBFK",
+   "QNBTR"
+  ],
+  "kume_boyu": {
+   "eslesen_DSTKF": 30,
+   "eslesen_OZATD": 30,
+   "eslesen_PEKGY": 30,
+   "eslesen_TEHOL": 30,
+   "eslesen_TRHOL": 30,
+   "evren_DSTKF": 553,
+   "evren_ortak": 543,
+   "fonlu": 21,
+   "halka_arz": 19
+  },
+  "tekil_eslesen": 118,
+  "test_edilecek_seri": 1135
+ },
+ "evren": {
+  "kod": 629,
+  "kucuk_harfli_kod": [
+   "trhol"
+  ],
+  "limit_asan": [
+   {
+    "kod": "DUNYH",
+    "tarih": "2025-10-02",
+    "r": 0.21,
+    "carpan": 1.0,
+    "sermaye_k": 1.67
+   },
+   {
+    "kod": "GSDDE",
+    "tarih": "2026-07-09",
+    "r": -0.104,
+    "carpan": 1.0,
+    "sermaye_k": 1.0
+   },
+   {
+    "kod": "LYDYE",
+    "tarih": "2024-10-02",
+    "r": 0.21,
+    "carpan": 1.0,
+    "sermaye_k": 1.0
+   },
+   {
+    "kod": "POLHO",
+    "tarih": "2025-09-16",
+    "r": 3.193,
+    "carpan": 1.0,
+    "sermaye_k": 0.201
+   },
+   {
+    "kod": "QNBFK",
+    "tarih": "2024-12-02",
+    "r": -0.501,
+    "carpan": 1.0,
+    "sermaye_k": 1.0
+   },
+   {
+    "kod": "QNBFK",
+    "tarih": "2024-12-11",
+    "r": 0.841,
+    "carpan": 1.961,
+    "sermaye_k": 2.0
+   },
+   {
+    "kod": "QNBTR",
+    "tarih": "2025-09-03",
+    "r": -0.257,
+    "carpan": 1.0,
+    "sermaye_k": 1.0
+   },
+   {
+    "kod": "TRHOL",
+    "tarih": "2025-09-03",
+    "r": 0.324,
+    "carpan": 1.0,
+    "sermaye_k": 1.0
+   }
+  ],
+  "temettu_duzeltmesi": 447
+ }
+}
